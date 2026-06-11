@@ -1,6 +1,6 @@
 [package]
 name = "bjorst-neon-pg"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["Bjorst Engineering <engineering@bjorst.com>"]
 license = "MIT"
